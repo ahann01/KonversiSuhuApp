@@ -41,12 +41,14 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel1.setBackground(new java.awt.Color(255, 153, 153));
+        jPanel1.setBackground(new java.awt.Color(255, 248, 240));
 
-        lblJudul.setFont(new java.awt.Font("Segoe Print", 1, 14)); // NOI18N
+        lblJudul.setFont(new java.awt.Font("Segoe UI Variable", 1, 16)); // NOI18N
+        lblJudul.setForeground(new java.awt.Color(51, 51, 51));
         lblJudul.setText("APLIKASI KONVERSI SUHU");
 
-        lblInput.setFont(new java.awt.Font("Segoe UI Light", 0, 12)); // NOI18N
+        lblInput.setFont(new java.awt.Font("Segoe UI Variable", 1, 12)); // NOI18N
+        lblInput.setForeground(new java.awt.Color(51, 51, 51));
         lblInput.setText("Masukan Suhu");
 
         txtSuhu.addKeyListener(new java.awt.event.KeyAdapter() {
@@ -58,11 +60,13 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
             }
         });
 
-        cmbKonversi.setFont(new java.awt.Font("Segoe UI Light", 0, 12)); // NOI18N
+        cmbKonversi.setBackground(new java.awt.Color(255, 236, 236));
+        cmbKonversi.setFont(new java.awt.Font("Segoe UI Variable", 1, 12)); // NOI18N
+        cmbKonversi.setForeground(new java.awt.Color(51, 51, 51));
         cmbKonversi.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Celcius ke Fahrenheit", "Celcius ke Reamur", "Celcius ke Kelvin", "Fahrenheit ke Celcius", "Reamur ke Celcius", "Kelvin ke Celcius" }));
 
-        btnKonversi.setBackground(new java.awt.Color(51, 51, 51));
-        btnKonversi.setFont(new java.awt.Font("Segoe UI Light", 0, 12)); // NOI18N
+        btnKonversi.setBackground(new java.awt.Color(165, 214, 167));
+        btnKonversi.setFont(new java.awt.Font("Segoe UI Variable", 0, 12)); // NOI18N
         btnKonversi.setText("Konversi");
         btnKonversi.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -70,8 +74,8 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
             }
         });
 
-        btnReset.setBackground(new java.awt.Color(51, 51, 51));
-        btnReset.setFont(new java.awt.Font("Segoe UI Light", 0, 12)); // NOI18N
+        btnReset.setBackground(new java.awt.Color(224, 224, 224));
+        btnReset.setFont(new java.awt.Font("Segoe UI Variable", 0, 12)); // NOI18N
         btnReset.setText("Reset");
         btnReset.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -79,7 +83,9 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
             }
         });
 
-        rbDariCelcius.setFont(new java.awt.Font("Segoe UI Light", 0, 12)); // NOI18N
+        rbDariCelcius.setBackground(new java.awt.Color(255, 236, 236));
+        rbDariCelcius.setFont(new java.awt.Font("Segoe UI Variable", 1, 12)); // NOI18N
+        rbDariCelcius.setForeground(new java.awt.Color(51, 51, 51));
         rbDariCelcius.setText("Dari Celcius");
         rbDariCelcius.addItemListener(new java.awt.event.ItemListener() {
             public void itemStateChanged(java.awt.event.ItemEvent evt) {
@@ -92,7 +98,9 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
             }
         });
 
-        rbKeCelcius.setFont(new java.awt.Font("Segoe UI Light", 0, 12)); // NOI18N
+        rbKeCelcius.setBackground(new java.awt.Color(255, 236, 236));
+        rbKeCelcius.setFont(new java.awt.Font("Segoe UI Variable", 1, 12)); // NOI18N
+        rbKeCelcius.setForeground(new java.awt.Color(51, 51, 51));
         rbKeCelcius.setText("Ke Celcius");
         rbKeCelcius.addItemListener(new java.awt.event.ItemListener() {
             public void itemStateChanged(java.awt.event.ItemEvent evt) {
@@ -105,46 +113,45 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                .addGap(0, 36, Short.MAX_VALUE)
+                .addGap(0, 44, Short.MAX_VALUE)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                        .addComponent(lblInput, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(txtSuhu, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(26, 26, 26))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(cmbKonversi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(37, 37, 37)
+                        .addComponent(btnKonversi, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(77, 77, 77))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addComponent(cmbKonversi, javax.swing.GroupLayout.PREFERRED_SIZE, 163, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addGap(37, 37, 37)
-                                .addComponent(btnKonversi)))
-                        .addGap(37, 37, 37)))
+                                .addComponent(lblInput, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(txtSuhu, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addGap(26, 26, 26)))
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(26, 26, 26)
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(rbKeCelcius)
-                            .addComponent(rbDariCelcius)))
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(rbDariCelcius, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(rbKeCelcius, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(3, 3, 3)
-                        .addComponent(btnReset)))
+                        .addComponent(btnReset, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addGap(44, 44, 44))
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGap(93, 93, 93)
-                        .addComponent(lblJudul))
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGap(100, 100, 100)
-                        .addComponent(lblHasil, javax.swing.GroupLayout.PREFERRED_SIZE, 164, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(93, 93, 93)
+                .addComponent(lblJudul)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(lblHasil, javax.swing.GroupLayout.PREFERRED_SIZE, 164, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(111, 111, 111))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addContainerGap()
                 .addComponent(lblJudul)
-                .addGap(56, 56, 56)
+                .addGap(35, 35, 35)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(txtSuhu, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(rbDariCelcius)
@@ -155,11 +162,11 @@ public class FrmKonversiSuhu extends javax.swing.JFrame {
                     .addComponent(rbKeCelcius))
                 .addGap(27, 27, 27)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnKonversi)
-                    .addComponent(btnReset))
+                    .addComponent(btnKonversi, javax.swing.GroupLayout.PREFERRED_SIZE, 20, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnReset, javax.swing.GroupLayout.PREFERRED_SIZE, 20, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addComponent(lblHasil, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(16, Short.MAX_VALUE))
+                .addContainerGap(22, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
